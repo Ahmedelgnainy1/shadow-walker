@@ -27,7 +27,6 @@ import { AudioSystem } from './AudioSystem.js';
 import { Room1 } from './rooms/Room1.js';
 import { Room2 } from './rooms/Room2.js';
 import { Room3 } from './rooms/Room3.js';
-import { Room4 } from './rooms/Room4.js';
 import { ROOM_COUNT } from './config.js';
 import { matrixToRows, formatTime } from './utils/helpers.js';
 
@@ -123,7 +122,7 @@ export class Game {
     this.lighting.registerLamp(this.lamp2);
     this.shadows.setLamps(this.lampCtl.lamps);
 
-    this.rooms = [new Room1(this), new Room2(this), new Room3(this), new Room4(this)].slice(0, ROOM_COUNT);
+    this.rooms = [new Room1(this), new Room2(this), new Room3(this)].slice(0, ROOM_COUNT);
     for (const r of this.rooms) this.scene.add(r.group);
     this.lamp2.region = { minX: -4.6, maxX: 4.6, minZ: -47.1, maxZ: -43.5, maxHeight: 6 };
     this.lamp2.maxHeight = 6;
