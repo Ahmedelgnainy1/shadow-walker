@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Shadow Walker — procedural textures</title>
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.js" } }</script>
+<style>body{background:#111;color:#ddd;font-family:sans-serif}figure{display:inline-block;margin:10px}img{width:256px;height:256px;border:1px solid #444}</style>
+</head><body><h2>Procedural textures (right-click → Save image)</h2><div id="out"></div>
+<script type="module">
+import * as TX from '../src/utils/textures.js';
+const gens = { stone: TX.stoneTexture, wood: TX.woodTexture, metal: () => TX.metalTexture(256), marble: TX.marbleTexture, plaster: TX.plasterTexture, door: TX.doorTexture };
+for (const [name, fn] of Object.entries(gens)) {
+  const { map, bump } = fn();
+  for (const [kind, t] of [['color', map], ['bump', bump]]) {
+    const f = document.createElement('figure');
+    f.innerHTML = `<img src="${t.image.toDataURL()}"><figcaption>${name}_${kind}.png</figcaption>`;
+    document.getElementById('out').appendChild(f);
+  }
+}
+</script></body></html>

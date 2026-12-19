@@ -1,0 +1,267 @@
+[
+ {
+  "name": "Main menu visible",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Instructions screen opens",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Back to menu",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Game starts (state=playing)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "No JavaScript errors on start",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "HUD visible",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "WASD movement moves the player forward",
+  "pass": true,
+  "detail": "[-3, -7.1365152462738966]"
+ },
+ {
+  "name": "Mouse look rotates the camera",
+  "pass": true,
+  "detail": "[0, -0.44000000000000006, 0.11000000000000001]"
+ },
+ {
+  "name": "Space jumps (rises ~1 m and lands)",
+  "pass": true,
+  "detail": "[0.8399999999999999, True, 0]"
+ },
+ {
+  "name": "Collision: cannot walk through side wall",
+  "pass": true,
+  "detail": "x=5.70"
+ },
+ {
+  "name": "Collision: cannot walk through the pillar",
+  "pass": true,
+  "detail": "z=-7.08"
+ },
+ {
+  "name": "Collision: closed door blocks the player",
+  "pass": true,
+  "detail": "[-15.75, False]"
+ },
+ {
+  "name": "Left click places the carried lamp on the floor",
+  "pass": true,
+  "detail": "[True, False, 2.290801183736084e-05, -5.499973853023369, 1]"
+ },
+ {
+  "name": "Right-drag repositions the placed lamp (camera frozen while dragging)",
+  "pass": true,
+  "detail": "[0, 2.3907131954058007, 2.3898319220693427, False]"
+ },
+ {
+  "name": "R/F change lamp height",
+  "pass": true,
+  "detail": "[0.9299999999999999, 1.8299999999999987, 0.9299999999999999]"
+ },
+ {
+  "name": "Arrow keys rotate the beam",
+  "pass": true,
+  "detail": "[-0.0, 1.2999999999999994]"
+ },
+ {
+  "name": "C cycles light colour, L toggles the lamp",
+  "pass": true,
+  "detail": "[1, 0, True, True]"
+ },
+ {
+  "name": "Moving the lamp changes the shadow at a point immediately",
+  "pass": true,
+  "detail": "['shadow', 'lit']"
+ },
+ {
+  "name": "Rendered shadows change on screen when the lamp moves",
+  "pass": true,
+  "detail": "12.7% pixels changed"
+ },
+ {
+  "name": "Room 1: lamp too high \u2192 shadow too short, no button",
+  "pass": true,
+  "detail": "['tooShort', False]"
+ },
+ {
+  "name": "Room 1: lamp too low \u2192 shadow overshoots, no button",
+  "pass": true,
+  "detail": "['tooLong', False]"
+ },
+ {
+  "name": "Room 1: correct height reveals the hidden button",
+  "pass": true,
+  "detail": "h=3.90 m"
+ },
+ {
+  "name": "Room 1: press E on the button opens the exit door",
+  "pass": true,
+  "detail": "EPress the button"
+ },
+ {
+  "name": "Walk through the door into Room 2 (lamp comes along)",
+  "pass": true,
+  "detail": "[True, 1, True]"
+ },
+ {
+  "name": "Door closes behind the player",
+  "pass": true,
+  "detail": "[False, 0]"
+ },
+ {
+  "name": "Room 2: lever prompt shown",
+  "pass": true,
+  "detail": "EPull the lever (when the shadow is a circle)"
+ },
+ {
+  "name": "Room 2: ring shadow lands on the screen",
+  "pass": true,
+  "detail": "[True, '0.491']"
+ },
+ {
+  "name": "Room 2: pulling at the wrong moment fails",
+  "pass": true,
+  "detail": "[False, 1]"
+ },
+ {
+  "name": "Room 2: pulling when the shadow is a circle opens the door",
+  "pass": true,
+  "detail": "circularity=0.976"
+ },
+ {
+  "name": "Enter Room 3 (second lamp becomes available)",
+  "pass": true,
+  "detail": "[True, 2, True]"
+ },
+ {
+  "name": "Room 3: unprepared (carried lamp) chasm A is not crossable",
+  "pass": true,
+  "detail": "path len 0"
+ },
+ {
+  "name": "Room 3: lamp 1 placed by click, raised and aimed",
+  "pass": true,
+  "detail": "[1.571077439869117e-56, -36.60000000000003, 5.4749999999999925] {\"sel1\": \"Lamp 1 (yours)\", \"secs\": \"15\", \"falls\": 0, \"state\": \"playing\", \"h\": 5.474999999999993}"
+ },
+ {
+  "name": "Room 3: Tab selects lamp 2; it is switched on, moved and aimed remotely",
+  "pass": true,
+  "detail": "[true, 0, -46.599999999459165, 5.474999999991452]"
+ },
+ {
+  "name": "Room 3: chasm A crossed on moving shadow platforms",
+  "pass": true,
+  "detail": "{\"ok\": true, \"len\": 53, \"dur\": \"6.2\", \"res\": {\"fell\": false, \"z\": -43.4}, \"z\": -43.4, \"falls\": 0}"
+ },
+ {
+  "name": "Room 3: status warns that Lamp 1 floods Chasm B",
+  "pass": true,
+  "detail": "Chasm A crossed \u2713 \u00b7 Lamp 1's beam floods Chasm B \u2014 Tab to it and switch it off (L)"
+ },
+ {
+  "name": "Room 3: Lamp 1 switched off remotely from the island",
+  "pass": true,
+  "detail": "Chasm A crossed \u2713 \u00b7 Now light Chasm B with Lamp 2"
+ },
+ {
+  "name": "Room 3: chasm B crossed using lamp 2 shadows",
+  "pass": true,
+  "detail": "{\"ok\": true, \"len\": 20, \"res\": {\"fell\": false, \"z\": -53.4}, \"z\": -53.4, \"falls\": 0}"
+ },
+ {
+  "name": "Room 3: stepping onto non-shadow void makes you fall and respawn (\u221210 s)",
+  "pass": true,
+  "detail": "[1, -54.5, 12.199999999997999]"
+ },
+ {
+  "name": "Room 3: no fall while airborne; landing on void still falls",
+  "pass": true,
+  "detail": "[False, 1]"
+ },
+ {
+  "name": "Room 3: seal stays shut without red light",
+  "pass": true,
+  "detail": "Sealed \u2014 a hidden sigil waits for the right light"
+ },
+ {
+  "name": "Room 3: red light reveals the sigil and E opens the final exit",
+  "pass": true,
+  "detail": "reveal=0.77"
+ },
+ {
+  "name": "Victory screen after walking through the final exit",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Score computed from time, battery, rooms, moves, misses, falls",
+  "pass": true,
+  "detail": "total=13103 grade=S"
+ },
+ {
+  "name": "Play Again restarts a fresh run",
+  "pass": true,
+  "detail": "['playing', 0, 0, 719.6000000000004]"
+ },
+ {
+  "name": "Timer counts down",
+  "pass": true,
+  "detail": "719.55\u2192718.95"
+ },
+ {
+  "name": "Battery drains while the lamp is on",
+  "pass": true,
+  "detail": "99.91\u219299.79"
+ },
+ {
+  "name": "Battery does not drain while the lamp is off",
+  "pass": true,
+  "detail": "99.790\u219299.790"
+ },
+ {
+  "name": "Low battery warning, flicker and dimming below 20%",
+  "pass": true,
+  "detail": "[False, 1, 0.9711249999999998]"
+ },
+ {
+  "name": "Pause menu opens, freezes the timer, Resume works",
+  "pass": true,
+  "detail": "[True, True, 'playing']"
+ },
+ {
+  "name": "Battery depletion \u2192 Game Over",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Timer reaching zero \u2192 Game Over",
+  "pass": true,
+  "detail": "Time ran out. The museum keeps you forever."
+ },
+ {
+  "name": "Return to main menu",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "No JavaScript errors during the whole run",
+  "pass": true,
+  "detail": ""
+ }
+]
